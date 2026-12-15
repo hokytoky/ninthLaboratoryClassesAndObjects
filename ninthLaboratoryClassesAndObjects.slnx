@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ninthLaboratoryClassesAndObjects/ninthLaboratoryClassesAndObjects.vcxproj" Id="c7802a56-097c-42d8-9d6b-751903d48951" />
+</Solution>
